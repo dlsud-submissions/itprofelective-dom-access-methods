@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript DOM Access Methods</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>JavaScript DOM Access Methods</h1>
+
+      <div class="description">
+        How JavaScript communicates with HTML elements through the DOM. It is
+        one of the most important foundations in web development because it
+        allows webpages to become interactive and dynamic.
+      </div>
+
+      <div id="msgId" class="message-box">Message via ID</div>
+
+      <div class="msgClass message-box">Message via Class</div>
+
+      <p class="message-box">Message via Tag</p>
+
+      <input
+        type="text"
+        name="msgName"
+        class="message-box"
+        value="Message via Name"
+        readonly
+      />
+
+      <div class="button-group">
+        <button id="btnId">getElementById()</button>
+        <button id="btnClass">getElementsByClassName()</button>
+        <button id="btnTag">getElementsByTagName()</button>
+        <button id="btnName">getElementsByName()</button>
+        <button id="btnReset">Reset</button>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
