@@ -2,16 +2,13 @@
 Guide Questions
 
 1. Why does getElementById() return a single element while the other three methods return collections?
-
-getElementById() returns only one element because an id must be unique in an HTML document. The other methods may match multiple elements, so they return collections.
+- getElementById() returns only a single element because IDs in HTML are inherently unique. No two elements can possess them. Thus getElementById() defaults to catching only one element from the HTML document.
 
 2. What data type does getElementsByClassName() return, and why can't you use array methods like .map() directly on it?
-
-It returns an HTMLCollection. It behaves like an array but is not a true JavaScript array, so array methods such as map() are unavailable unless it is converted first.
+- getElementsByClassName() does not return a native array, instead it returns an HTMLCollection of type Element, as demonstrated by MDN’s reference below. That’s why array methods like .map() or .filter() doesn’t work on it unless it is first converted into an array.
 
 3. In what real-world scenario would getElementsByName() be more useful than getElementsByClassName()?
-
-It is commonly used with forms, where multiple inputs share the same name attribute, such as radio buttons or checkboxes.
+- getElementsByName() would be more useful than getElementsByClassName() when it comes to selecting DOM Form objects, such as inputs, radio, email, etc. getElementsByClassName() is for more of a general use of selecting objects by their classes.
 */
 
 document.getElementById("btnId").addEventListener("click", function () {
